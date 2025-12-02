@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Employee Salary Calculator</title>
+</head>
+<body>
+  <h2>Employee Salary Calculator</h2>
+  <form method="POST" action="/">
+    <label for="basic_salary">Basic Salary:</label>
+    <input type="number" id="basic_salary" name="basic_salary" step="0.01" required><br><br>
+
+    <label for="bonus">Bonus:</label>
+    <input type="number" id="bonus" name="bonus" step="0.01" required><br><br>
+
+    <label for="deductions">Deductions:</label>
+    <input type="number" id="deductions" name="deductions" step="0.01" required><br><br>
+
+    <button type="submit">Calculate Salary</button>
+  </form>
+
+  {% if salary is not none %}
+    <h3>Total Salary: {{ salary }}</h3>
+  {% endif %}
+</body>
+</html>
